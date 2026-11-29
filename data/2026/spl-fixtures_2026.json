@@ -37227,7 +37227,7 @@
   {
     "code": 2672700,
     "event": 13,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 73,
     "kickoff_time": "2026-11-20T17:30:00Z",
@@ -37617,7 +37617,7 @@
   {
     "code": 2672739,
     "event": 13,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 113,
     "kickoff_time": "2026-11-26T14:25:00Z",
@@ -37972,7 +37972,7 @@
   {
     "code": 2672737,
     "event": 13,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 109,
     "kickoff_time": "2026-11-26T15:05:00Z",
@@ -38328,7 +38328,7 @@
   {
     "code": 2672743,
     "event": 13,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 112,
     "kickoff_time": "2026-11-26T17:30:00Z",
@@ -38677,7 +38677,7 @@
   {
     "code": 2672742,
     "event": 13,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 116,
     "kickoff_time": "2026-11-27T12:15:00Z",
@@ -39044,7 +39044,7 @@
   {
     "code": 2672744,
     "event": 13,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 117,
     "kickoff_time": "2026-11-27T14:20:00Z",
@@ -39382,7 +39382,7 @@
   {
     "code": 2672741,
     "event": 13,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 115,
     "kickoff_time": "2026-11-27T17:30:00Z",
@@ -39748,7 +39748,7 @@
   {
     "code": 2672740,
     "event": 13,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 114,
     "kickoff_time": "2026-11-28T12:15:00Z",
@@ -40074,7 +40074,7 @@
   {
     "code": 2672738,
     "event": 13,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 111,
     "kickoff_time": "2026-11-28T14:20:00Z",
@@ -40410,7 +40410,7 @@
   {
     "code": 2672736,
     "event": 13,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 110,
     "kickoff_time": "2026-11-28T17:30:00Z",
