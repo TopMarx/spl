@@ -1,11 +1,11 @@
 {
   "season": 2026,
-  "fetch_type": "gw_closure",
-  "last_run": "2026-11-29T12:58:09.322688+00:00",
-  "current_gw": 13,
+  "fetch_type": "active_gw",
+  "last_run": "2026-12-04T02:40:07.561711+00:00",
+  "current_gw": 14,
   "last_closed_gw": 13,
-  "expected_count": 717,
-  "fetched_count": 717,
+  "expected_count": 241,
+  "fetched_count": 241,
   "failed_ids": [],
   "completed": true,
   "event_status": "event-status unavailable"
