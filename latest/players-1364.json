@@ -2,7 +2,7 @@
   "team_opta_id": 1364,
   "team_name": "Al Khaleej",
   "season": 2026,
-  "generated_at": "2026-12-06T02:58:24.153063+00:00",
+  "generated_at": "2026-12-08T02:56:49.689107+00:00",
   "players": [
     {
       "player_id": 300,
@@ -13353,7 +13353,7 @@
           "element": 296,
           "fixture": 121,
           "opponent_team": 6,
-          "total_points": 12,
+          "total_points": 11,
           "was_home": true,
           "kickoff_time": "2026-12-04T12:55:00Z",
           "team_h_score": 2,
@@ -13367,7 +13367,7 @@
           "goals_conceded": 2,
           "penalties_saved": 0,
           "penalties_missed": 0,
-          "yellow_cards": 0,
+          "yellow_cards": 1,
           "red_cards": 0,
           "saves": 0,
           "own_goals": 0,
