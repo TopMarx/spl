@@ -1,12 +1,12 @@
 {
   "season": 2026,
-  "fetch_type": "gw_closure",
-  "last_run": "2026-12-08T14:56:26.171626+00:00",
+  "fetch_type": "none",
+  "last_run": "2026-12-09T02:31:09.291276+00:00",
   "current_gw": 14,
   "last_closed_gw": 14,
   "expected_count": 719,
   "fetched_count": 719,
   "failed_ids": [],
   "completed": true,
-  "event_status": "event-status unavailable"
+  "reason": "GW14 closure already recorded"
 }
