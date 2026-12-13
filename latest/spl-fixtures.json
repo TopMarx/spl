@@ -44370,7 +44370,7 @@
   {
     "code": 2672754,
     "event": 15,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 127,
     "kickoff_time": "2026-12-10T12:30:00Z",
@@ -44706,7 +44706,7 @@
   {
     "code": 2672758,
     "event": 15,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 130,
     "kickoff_time": "2026-12-10T14:45:00Z",
@@ -45063,7 +45063,7 @@
   {
     "code": 2672761,
     "event": 15,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 128,
     "kickoff_time": "2026-12-10T17:30:00Z",
@@ -45408,7 +45408,7 @@
   {
     "code": 2672760,
     "event": 15,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 134,
     "kickoff_time": "2026-12-11T11:40:00Z",
@@ -45757,7 +45757,7 @@
   {
     "code": 2672757,
     "event": 15,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 132,
     "kickoff_time": "2026-12-11T14:50:00Z",
@@ -46143,7 +46143,7 @@
   {
     "code": 2672756,
     "event": 15,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 131,
     "kickoff_time": "2026-12-11T17:30:00Z",
@@ -46508,7 +46508,7 @@
   {
     "code": 2672762,
     "event": 15,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 135,
     "kickoff_time": "2026-12-12T12:40:00Z",
@@ -46837,7 +46837,7 @@
   {
     "code": 2672755,
     "event": 15,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 129,
     "kickoff_time": "2026-12-12T14:25:00Z",
@@ -46903,6 +46903,10 @@
           {
             "value": 1,
             "element": 584
+          },
+          {
+            "value": 1,
+            "element": 597
           },
           {
             "value": 1,
@@ -47202,7 +47206,7 @@
   {
     "code": 2672759,
     "event": 15,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 133,
     "kickoff_time": "2026-12-12T16:00:00Z",
@@ -47402,6 +47406,10 @@
           {
             "value": 2,
             "element": 435
+          },
+          {
+            "value": 1,
+            "element": 406
           },
           {
             "value": 1,

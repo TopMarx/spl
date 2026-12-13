@@ -153,14 +153,25 @@ gw,14,8,437,215707,Aschraf El Mahdioui,MID,11,False
 gw,14,9,649,564807,Julien Domingues,FWD,25,True
 gw,14,10,597,429421,Afimico Pululu,FWD,23,False
 gw,14,11,74,144485,Ivan Toney,FWD,18,False
-season,,1,462,66763,Koen Casteels,GK,82,False
+gw,15,1,373,87403,Milan Borjan,GK,18,True
+gw,15,2,22,170409,Andrei Girotto,DEF,12,False
+gw,15,3,549,607088,Nathan Zeze,DEF,12,False
+gw,15,4,465,88477,Nacho,DEF,10,False
+gw,15,5,616,136380,Bersant Celina,MID,18,False
+gw,15,6,518,546811,Iker Kortajarena,MID,13,False
+gw,15,7,648,485385,Samú Costa,MID,12,False
+gw,15,8,679,625949,Abdoulaye Kanté,MID,10,False
+gw,15,9,24,189542,Alexandre Mendy,FWD,15,False
+gw,15,10,677,178301,Ollie Watkins,FWD,14,False
+gw,15,11,327,14937,Cristiano Ronaldo,FWD,12,False
+season,,1,438,425632,Mailson,GK,87,False
 season,,2,464,604258,Mohammed Abu Al Shamat,DEF,127,False
-season,,3,191,517563,Mohammed Mahzari,DEF,106,False
-season,,4,218,443257,Abdullah Khateeb,DEF,87,False
-season,,5,658,433036,Tijjani Reijnders,MID,113,False
-season,,6,200,171317,Rúben Neves,MID,109,False
-season,,7,207,180793,Sergej Savić,MID,104,False
-season,,8,427,172782,Josh Brownhill,MID,94,False
-season,,9,74,144485,Ivan Toney,FWD,160,True
-season,,10,649,564807,Julien Domingues,FWD,100,False
-season,,11,327,14937,Cristiano Ronaldo,FWD,97,False
+season,,3,191,517563,Mohammed Mahzari,DEF,115,False
+season,,4,550,204727,Malang Sarr,DEF,96,False
+season,,5,658,433036,Tijjani Reijnders,MID,117,False
+season,,6,200,171317,Rúben Neves,MID,111,False
+season,,7,207,180793,Sergej Savić,MID,108,False
+season,,8,427,172782,Josh Brownhill,MID,97,False
+season,,9,74,144485,Ivan Toney,FWD,167,True
+season,,10,327,14937,Cristiano Ronaldo,FWD,109,False
+season,,11,677,178301,Ollie Watkins,FWD,105,False
