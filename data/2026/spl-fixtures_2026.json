@@ -49531,7 +49531,7 @@
             "element": 288
           },
           {
-            "value": 10,
+            "value": 11,
             "element": 260
           },
           {
@@ -49593,7 +49593,7 @@
             "element": 373
           },
           {
-            "value": 11,
+            "value": 10,
             "element": 632
           },
           {
@@ -49605,7 +49605,7 @@
             "element": 631
           },
           {
-            "value": 5,
+            "value": 6,
             "element": 377
           },
           {
@@ -49625,7 +49625,7 @@
             "element": 391
           },
           {
-            "value": 2,
+            "value": 3,
             "element": 641
           }
         ]
@@ -50069,33 +50069,724 @@
     "code": 2672768,
     "event": 16,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 141,
     "kickoff_time": "2026-12-18T13:00:00Z",
-    "minutes": 0,
+    "minutes": 90,
     "provisional_start_time": false,
-    "started": false,
+    "started": true,
     "team_a": 18,
-    "team_a_score": null,
+    "team_a_score": 5,
     "team_h": 7,
-    "team_h_score": null,
-    "stats": []
+    "team_h_score": 1,
+    "stats": [
+      {
+        "identifier": "goals_scored",
+        "a": [
+          {
+            "value": 3,
+            "element": 177
+          },
+          {
+            "value": 1,
+            "element": 79
+          },
+          {
+            "value": 1,
+            "element": 628
+          }
+        ],
+        "h": [
+          {
+            "value": 1,
+            "element": 294
+          }
+        ]
+      },
+      {
+        "identifier": "assists",
+        "a": [
+          {
+            "value": 2,
+            "element": 177
+          },
+          {
+            "value": 1,
+            "element": 56
+          },
+          {
+            "value": 1,
+            "element": 65
+          },
+          {
+            "value": 1,
+            "element": 668
+          }
+        ],
+        "h": [
+          {
+            "value": 1,
+            "element": 275
+          }
+        ]
+      },
+      {
+        "identifier": "penalties_saved",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "penalties_missed",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "yellow_cards",
+        "a": [
+          {
+            "value": 1,
+            "element": 79
+          }
+        ],
+        "h": [
+          {
+            "value": 1,
+            "element": 294
+          },
+          {
+            "value": 1,
+            "element": 303
+          },
+          {
+            "value": 1,
+            "element": 320
+          },
+          {
+            "value": 1,
+            "element": 693
+          }
+        ]
+      },
+      {
+        "identifier": "red_cards",
+        "a": [],
+        "h": [
+          {
+            "value": 1,
+            "element": 306
+          }
+        ]
+      },
+      {
+        "identifier": "saves",
+        "a": [
+          {
+            "value": 2,
+            "element": 51
+          }
+        ],
+        "h": [
+          {
+            "value": 7,
+            "element": 298
+          }
+        ]
+      },
+      {
+        "identifier": "own_goals",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "bonus",
+        "a": [
+          {
+            "value": 3,
+            "element": 177
+          },
+          {
+            "value": 2,
+            "element": 65
+          },
+          {
+            "value": 1,
+            "element": 79
+          }
+        ],
+        "h": []
+      },
+      {
+        "identifier": "fmmp",
+        "a": [
+          {
+            "value": 1,
+            "element": 177
+          }
+        ],
+        "h": []
+      },
+      {
+        "identifier": "winning_goals",
+        "a": [
+          {
+            "value": 1,
+            "element": 177
+          }
+        ],
+        "h": []
+      },
+      {
+        "identifier": "clearances_blocks_interceptions",
+        "a": [
+          {
+            "value": 12,
+            "element": 72
+          },
+          {
+            "value": 8,
+            "element": 65
+          },
+          {
+            "value": 8,
+            "element": 615
+          },
+          {
+            "value": 7,
+            "element": 55
+          },
+          {
+            "value": 6,
+            "element": 51
+          },
+          {
+            "value": 6,
+            "element": 56
+          },
+          {
+            "value": 6,
+            "element": 668
+          },
+          {
+            "value": 3,
+            "element": 79
+          },
+          {
+            "value": 3,
+            "element": 628
+          },
+          {
+            "value": 2,
+            "element": 53
+          },
+          {
+            "value": 2,
+            "element": 59
+          },
+          {
+            "value": 2,
+            "element": 177
+          },
+          {
+            "value": 1,
+            "element": 48
+          }
+        ],
+        "h": [
+          {
+            "value": 23,
+            "element": 621
+          },
+          {
+            "value": 11,
+            "element": 298
+          },
+          {
+            "value": 9,
+            "element": 303
+          },
+          {
+            "value": 9,
+            "element": 320
+          },
+          {
+            "value": 8,
+            "element": 301
+          },
+          {
+            "value": 4,
+            "element": 275
+          },
+          {
+            "value": 4,
+            "element": 304
+          },
+          {
+            "value": 3,
+            "element": 294
+          },
+          {
+            "value": 3,
+            "element": 297
+          },
+          {
+            "value": 3,
+            "element": 693
+          },
+          {
+            "value": 2,
+            "element": 295
+          }
+        ]
+      },
+      {
+        "identifier": "performance_index",
+        "a": [
+          {
+            "value": 100,
+            "element": 177
+          },
+          {
+            "value": 97,
+            "element": 65
+          },
+          {
+            "value": 93,
+            "element": 79
+          },
+          {
+            "value": 92,
+            "element": 628
+          },
+          {
+            "value": 90,
+            "element": 668
+          },
+          {
+            "value": 87,
+            "element": 59
+          },
+          {
+            "value": 85,
+            "element": 56
+          },
+          {
+            "value": 76,
+            "element": 72
+          },
+          {
+            "value": 70,
+            "element": 615
+          },
+          {
+            "value": 68,
+            "element": 51
+          },
+          {
+            "value": 61,
+            "element": 55
+          }
+        ],
+        "h": [
+          {
+            "value": 79,
+            "element": 294
+          },
+          {
+            "value": 57,
+            "element": 693
+          },
+          {
+            "value": 50,
+            "element": 275
+          },
+          {
+            "value": 38,
+            "element": 297
+          },
+          {
+            "value": 26,
+            "element": 301
+          },
+          {
+            "value": 24,
+            "element": 621
+          },
+          {
+            "value": 20,
+            "element": 295
+          },
+          {
+            "value": 20,
+            "element": 320
+          },
+          {
+            "value": 15,
+            "element": 298
+          },
+          {
+            "value": 14,
+            "element": 303
+          },
+          {
+            "value": 13,
+            "element": 304
+          }
+        ]
+      }
+    ]
   },
   {
     "code": 2672771,
     "event": 16,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 144,
     "kickoff_time": "2026-12-18T14:45:00Z",
-    "minutes": 0,
+    "minutes": 90,
     "provisional_start_time": false,
-    "started": false,
+    "started": true,
     "team_a": 17,
-    "team_a_score": null,
+    "team_a_score": 0,
     "team_h": 11,
-    "team_h_score": null,
-    "stats": []
+    "team_h_score": 2,
+    "stats": [
+      {
+        "identifier": "goals_scored",
+        "a": [],
+        "h": [
+          {
+            "value": 2,
+            "element": 456
+          }
+        ]
+      },
+      {
+        "identifier": "assists",
+        "a": [],
+        "h": [
+          {
+            "value": 1,
+            "element": 227
+          },
+          {
+            "value": 1,
+            "element": 454
+          }
+        ]
+      },
+      {
+        "identifier": "penalties_saved",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "penalties_missed",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "yellow_cards",
+        "a": [
+          {
+            "value": 1,
+            "element": 26
+          }
+        ],
+        "h": [
+          {
+            "value": 1,
+            "element": 227
+          },
+          {
+            "value": 1,
+            "element": 672
+          }
+        ]
+      },
+      {
+        "identifier": "red_cards",
+        "a": [],
+        "h": [
+          {
+            "value": 1,
+            "element": 432
+          }
+        ]
+      },
+      {
+        "identifier": "saves",
+        "a": [
+          {
+            "value": 1,
+            "element": 34
+          }
+        ],
+        "h": [
+          {
+            "value": 3,
+            "element": 438
+          }
+        ]
+      },
+      {
+        "identifier": "own_goals",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "bonus",
+        "a": [
+          {
+            "value": 1,
+            "element": 23
+          }
+        ],
+        "h": [
+          {
+            "value": 3,
+            "element": 456
+          },
+          {
+            "value": 2,
+            "element": 438
+          }
+        ]
+      },
+      {
+        "identifier": "fmmp",
+        "a": [],
+        "h": [
+          {
+            "value": 1,
+            "element": 456
+          }
+        ]
+      },
+      {
+        "identifier": "winning_goals",
+        "a": [],
+        "h": [
+          {
+            "value": 1,
+            "element": 456
+          }
+        ]
+      },
+      {
+        "identifier": "clearances_blocks_interceptions",
+        "a": [
+          {
+            "value": 13,
+            "element": 678
+          },
+          {
+            "value": 12,
+            "element": 28
+          },
+          {
+            "value": 11,
+            "element": 41
+          },
+          {
+            "value": 9,
+            "element": 33
+          },
+          {
+            "value": 8,
+            "element": 25
+          },
+          {
+            "value": 7,
+            "element": 26
+          },
+          {
+            "value": 6,
+            "element": 22
+          },
+          {
+            "value": 5,
+            "element": 23
+          },
+          {
+            "value": 4,
+            "element": 47
+          },
+          {
+            "value": 3,
+            "element": 34
+          },
+          {
+            "value": 2,
+            "element": 24
+          },
+          {
+            "value": 2,
+            "element": 32
+          },
+          {
+            "value": 2,
+            "element": 635
+          },
+          {
+            "value": 1,
+            "element": 73
+          }
+        ],
+        "h": [
+          {
+            "value": 18,
+            "element": 437
+          },
+          {
+            "value": 14,
+            "element": 480
+          },
+          {
+            "value": 10,
+            "element": 591
+          },
+          {
+            "value": 9,
+            "element": 438
+          },
+          {
+            "value": 7,
+            "element": 436
+          },
+          {
+            "value": 7,
+            "element": 441
+          },
+          {
+            "value": 7,
+            "element": 456
+          },
+          {
+            "value": 6,
+            "element": 227
+          },
+          {
+            "value": 6,
+            "element": 432
+          },
+          {
+            "value": 6,
+            "element": 672
+          },
+          {
+            "value": 5,
+            "element": 454
+          },
+          {
+            "value": 5,
+            "element": 686
+          },
+          {
+            "value": 2,
+            "element": 592
+          },
+          {
+            "value": 1,
+            "element": 450
+          }
+        ]
+      },
+      {
+        "identifier": "performance_index",
+        "a": [
+          {
+            "value": 73,
+            "element": 23
+          },
+          {
+            "value": 68,
+            "element": 41
+          },
+          {
+            "value": 60,
+            "element": 33
+          },
+          {
+            "value": 51,
+            "element": 24
+          },
+          {
+            "value": 48,
+            "element": 32
+          },
+          {
+            "value": 47,
+            "element": 678
+          },
+          {
+            "value": 42,
+            "element": 28
+          },
+          {
+            "value": 42,
+            "element": 47
+          },
+          {
+            "value": 39,
+            "element": 26
+          },
+          {
+            "value": 38,
+            "element": 34
+          },
+          {
+            "value": 35,
+            "element": 627
+          }
+        ],
+        "h": [
+          {
+            "value": 80,
+            "element": 456
+          },
+          {
+            "value": 74,
+            "element": 438
+          },
+          {
+            "value": 72,
+            "element": 437
+          },
+          {
+            "value": 72,
+            "element": 480
+          },
+          {
+            "value": 68,
+            "element": 441
+          },
+          {
+            "value": 61,
+            "element": 227
+          },
+          {
+            "value": 61,
+            "element": 672
+          },
+          {
+            "value": 50,
+            "element": 454
+          },
+          {
+            "value": 49,
+            "element": 591
+          },
+          {
+            "value": 28,
+            "element": 432
+          },
+          {
+            "value": 19,
+            "element": 436
+          }
+        ]
+      }
+    ]
   },
   {
     "code": 2672706,
