@@ -2,7 +2,7 @@
   "team_opta_id": 9621,
   "team_name": "Diriyah Club",
   "season": 2026,
-  "generated_at": "2026-12-19T02:57:33.430461+00:00",
+  "generated_at": "2026-12-22T02:58:14.878010+00:00",
   "players": [
     {
       "player_id": 54,
@@ -12013,7 +12013,7 @@
           "team_a_score": 5,
           "round": 16,
           "modified": false,
-          "minutes": 75,
+          "minutes": 74,
           "goals_scored": 0,
           "assists": 1,
           "clean_sheets": 0,
@@ -13061,7 +13061,7 @@
           "team_a_score": 5,
           "round": 16,
           "modified": false,
-          "minutes": 14,
+          "minutes": 15,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,

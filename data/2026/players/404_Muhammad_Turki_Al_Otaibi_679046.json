@@ -1,21 +1,6 @@
 {
   "fixtures": [
     {
-      "id": 77,
-      "code": 2672702,
-      "team_h": 6,
-      "team_h_score": null,
-      "team_a": 10,
-      "team_a_score": null,
-      "event": 16,
-      "finished": false,
-      "minutes": 0,
-      "provisional_start_time": false,
-      "kickoff_time": "2026-12-21T17:00:00Z",
-      "event_name": "Round 16",
-      "is_home": false
-    },
-    {
       "id": 146,
       "code": 2672779,
       "team_h": 18,
@@ -864,8 +849,8 @@
       "total_points": 0,
       "was_home": false,
       "kickoff_time": "2026-12-21T17:00:00Z",
-      "team_h_score": null,
-      "team_a_score": null,
+      "team_h_score": 4,
+      "team_a_score": 4,
       "round": 16,
       "modified": false,
       "minutes": 0,
