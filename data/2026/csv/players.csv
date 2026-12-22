@@ -1,5 +1,5 @@
 player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_id,team_name,team_short_name,element_type,position,status,news,minutes,goals_scored,assists,clean_sheets,goals_conceded,own_goals,penalties_saved,penalties_missed,yellow_cards,red_cards,saves,bonus,fmmp,winning_goals,won_tackle,accurate_pass,clearances_blocks_interceptions,shot_target,big_chance_created,big_chance_missed,performance_index,total_points,now_cost,selected_by_percent
-74,144485,Ivan,Toney,Toney,,1,6770,Al Ahli,AHL,4,FWD,s,Suspended for Round 17 - موقوف عن الجولة الـ17,1222,20,5,4,16,0,0,1,4,0,0,17,6,6,8,202,38,33,5,13,1178,173,123,52.9
+74,144485,Ivan,Toney,Toney,,1,6770,Al Ahli,AHL,4,FWD,s,Suspended for Round 17 - موقوف عن الجولة الـ17,1222,20,5,4,16,0,0,1,4,0,0,17,6,6,8,202,38,33,5,13,1178,173,123,52.8
 75,222564,Francisco,Trincao,Trincao,Trincão,1,6770,Al Ahli,AHL,3,MID,a,,1265,6,3,6,20,0,0,0,0,0,0,5,1,1,8,381,63,17,6,2,1027,89,78,10.3
 76,243157,Wenderson,Rodrigues do Nascimento Galeno,Galeno,Galeno,1,6770,Al Ahli,AHL,3,MID,a,,934,2,4,4,13,0,0,0,1,0,0,8,1,1,3,200,51,10,3,3,832,61,74,5.8
 77,515117,Eduard,Spertsyan,Spertsyan,,1,6770,Al Ahli,AHL,3,MID,a,,1218,2,6,4,17,0,0,0,3,0,0,10,1,1,11,468,67,4,10,3,1051,81,69,21.4
@@ -131,7 +131,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 188,170031,Mohammed,Kanno,Kanno,Mohamed Kanno,4,1317,Al Hilal,HIL,3,MID,a,,909,1,1,5,9,0,0,0,2,0,0,7,0,1,12,471,63,7,2,7,801,54,58,1.7
 189,153885,Mohammed,Al Owais,Al Owais,Mohammed Al Owais,4,1317,Al Hilal,HIL,1,GK,a,,108,0,0,0,2,0,0,0,1,0,6,0,0,0,0,20,8,0,0,0,53,3,44,0.3
 190,725254,Mohammed,Al Sarnoukh,Al Sarnoukh,Mohammed Al Sarnoukh,4,1317,Al Hilal,HIL,2,DEF,a,,20,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,2,0,0,0,0,1,38,0.1
-191,517563,Mohammed,Mahzari,Mahzari,Mohammed Mahzari,4,1317,Al Hilal,HIL,2,DEF,a,,1364,0,10,8,12,0,0,0,1,0,0,13,3,0,11,630,140,2,10,0,1303,138,57,35.0
+191,517563,Mohammed,Mahzari,Mahzari,Mohammed Mahzari,4,1317,Al Hilal,HIL,2,DEF,a,,1364,0,10,8,12,0,0,0,1,0,0,13,3,0,11,630,140,2,10,0,1303,138,57,35.1
 192,623063,Mohammed,bin Al Muhaysh,Al Muhaysh,,4,1317,Al Hilal,HIL,2,DEF,u,Unregistered - غير مقيّد,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.0
 194,505480,Moteb,Al Harbi,M. Al Harbi,Moteb Al Harbi,4,1317,Al Hilal,HIL,2,DEF,a,,502,0,0,3,6,0,0,0,0,0,0,1,0,0,8,265,52,1,2,0,353,34,48,1.1
 195,635631,Murad,Al Hawsawi,M. Al Hawsawi,Murad Al Hawsawi,4,1317,Al Hilal,HIL,3,MID,a,,54,0,0,0,1,0,0,0,0,0,0,0,0,0,1,48,7,1,0,1,0,7,48,0.0
@@ -149,7 +149,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 207,180793,Sergej,Savić,Savić,,4,1317,Al Hilal,HIL,3,MID,a,,1337,7,3,9,10,0,0,0,1,0,0,16,0,7,17,618,96,11,9,5,1281,126,97,12.6
 208,606747,Suhayb Ayman,Al Zaid,Al Zaid,Suhayb Al Zaid,4,1317,Al Hilal,HIL,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.0
 209,194384,Sultan,Mandash,Mandash,Sultan Mandash,4,1317,Al Hilal,HIL,3,MID,a,,702,3,5,5,4,0,0,0,0,0,0,4,2,0,12,236,36,4,9,4,503,65,59,3.0
-210,222784,Theo,Hernandez,T. Hernandez,Théo Hernández,4,1317,Al Hilal,HIL,2,DEF,a,,880,2,1,5,6,0,0,0,0,0,0,16,0,0,8,451,82,7,3,1,951,92,64,14.7
+210,222784,Theo,Hernandez,T. Hernandez,Théo Hernández,4,1317,Al Hilal,HIL,2,DEF,a,,880,2,1,5,6,0,0,0,0,0,0,16,0,0,8,451,82,7,3,1,951,92,64,14.8
 211,615812,Turki Mashour,Al Ghamil,Al Ghamil,,4,1317,Al Hilal,HIL,4,FWD,u,Unregistered - غير مقيّد,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.0
 212,120026,Yassine,Bono,Bono,,4,1317,Al Hilal,HIL,1,GK,a,,1331,0,0,9,10,0,1,0,0,0,28,0,0,0,0,274,103,0,0,0,1001,88,55,31.0
 213,637256,Yusuf,Akçiçek,Yusuf,,4,1317,Al Hilal,HIL,2,DEF,a,,118,0,0,0,1,0,0,0,1,0,0,0,0,0,0,94,12,1,1,0,75,6,42,0.0
@@ -233,12 +233,12 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 285,564854,Unai,Hernandez,Hernandez,,6,1316,Al Ittihad,ITT,3,MID,u,Loan to Girona - إعارة إلى جيرونا,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,0.1
 286,424698,Faris,Abdi,Faris Abdi,Faris Abdi,6,1316,Al Ittihad,ITT,2,DEF,a,,1347,0,1,6,16,0,0,0,2,0,0,0,0,0,27,659,130,7,0,1,878,81,51,9.8
 287,592268,Mahamadou,Doumbia,Doumbia,,6,1316,Al Ittihad,ITT,3,MID,u,Unregistered - غير مقيّد,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,55,0.4
-288,87668,Danilo,Pereira,Danilo Pereira,Danilo Pereira,6,1316,Al Ittihad,ITT,2,DEF,a,,1317,0,1,4,18,1,0,0,0,1,0,17,0,0,9,735,179,1,1,3,1016,93,61,19.5
+288,87668,Danilo,Pereira,Danilo Pereira,Danilo Pereira,6,1316,Al Ittihad,ITT,2,DEF,a,,1317,0,1,4,18,1,0,0,0,1,0,17,0,0,9,735,179,1,1,3,1016,93,61,19.6
 289,116643,Fábio Henrique,Fabinho,Fabinho,,6,1316,Al Ittihad,ITT,3,MID,u,Free Agent - لاعب حرّ,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60,0.0
 290,231961,Houssem,Aouar,Aouar,,6,1316,Al Ittihad,ITT,3,MID,a,,1277,2,3,5,16,0,0,1,2,0,0,8,2,1,13,501,73,10,7,7,986,73,74,10.2
 291,194252,Steven,Bergwijn,Bergwijn,,6,1316,Al Ittihad,ITT,3,MID,a,,1070,7,5,4,14,0,0,0,3,0,0,10,1,1,5,408,40,18,4,4,1010,92,81,18.2
 292,243557,Moussa,Diaby,Diaby,,6,1316,Al Ittihad,ITT,3,MID,u,Move to Bayer Leverkusen - إنتقال الى باير ليفيركوزين,61,0,0,0,1,0,0,0,0,0,0,0,0,0,0,23,3,0,1,0,48,2,83,1.5
-293,234991,Youssef,En-Nesyri,En-Nesyri,,6,1316,Al Ittihad,ITT,4,FWD,a,,973,13,1,5,12,0,0,0,2,0,0,8,5,4,8,94,40,21,0,11,898,112,84,9.8
+293,234991,Youssef,En-Nesyri,En-Nesyri,,6,1316,Al Ittihad,ITT,4,FWD,a,,973,13,1,5,12,0,0,0,2,0,0,8,5,4,8,94,40,21,0,11,898,112,84,9.9
 603,606801,Muath,Faqeehi,Faqeehi,Muath Fagihy,6,1316,Al Ittihad,ITT,2,DEF,a,,121,0,0,0,2,0,0,0,0,0,0,0,0,0,2,44,14,0,0,0,0,10,39,0.2
 618,476412,Dion,Lopy,Lopy,,6,1316,Al Ittihad,ITT,3,MID,a,,991,0,1,3,10,0,0,0,4,1,0,1,0,0,14,560,94,4,1,0,792,42,60,0.5
 680,501534,Richard,Ríos,Ríos,,6,1316,Al Ittihad,ITT,3,MID,d,Doubtful - مشكوك في مشاركته,465,0,3,2,5,0,0,0,0,0,0,6,0,0,9,228,35,5,1,0,409,34,63,0.2
@@ -283,7 +283,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 621,228254,Kiki,Kouyaté,Kouyaté,,7,1364,Al Khaleej,KLJ,2,DEF,a,,766,1,0,1,17,0,0,0,3,0,0,3,0,0,11,349,123,1,0,0,483,44,45,0.2
 693,672826,Mateo,Benegas,Benegas,,7,1364,Al Khaleej,KLJ,4,FWD,a,,270,1,1,0,8,0,0,0,1,1,0,0,0,0,4,30,11,4,3,2,163,13,50,0.0
 115,706843,Abdulhadi Ali,Al Alwan,Al Alwan,,8,6780,Al Nassr,NAS,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.2
-327,14937,Cristiano,Ronaldo,Ronaldo,Cristiano Ronaldo,8,6780,Al Nassr,NAS,4,FWD,a,,1218,13,1,4,17,0,0,2,1,0,0,21,8,6,1,179,24,26,4,12,1062,127,125,23.5
+327,14937,Cristiano,Ronaldo,Ronaldo,Cristiano Ronaldo,8,6780,Al Nassr,NAS,4,FWD,a,,1218,13,1,4,17,0,0,2,1,0,0,21,8,6,1,179,24,26,4,12,1062,127,125,23.6
 328,428399,Joao,Felix,Joao Felix,João Félix,8,6780,Al Nassr,NAS,3,MID,a,,1300,3,12,6,16,0,0,0,7,0,0,4,2,1,8,408,61,23,20,6,1098,98,105,37.3
 329,110979,Sadio,Mane,Mane,,8,6780,Al Nassr,NAS,3,MID,a,,1313,3,6,6,14,0,0,0,0,0,0,0,0,1,14,365,69,12,6,3,1117,80,89,7.6
 330,129508,Kingsley,Coman,Coman,,8,6780,Al Nassr,NAS,3,MID,i,Muscle Injury - Expected Return: Late Dec - إصابة عضلية - العودة المتوقعة: أواخر ديسمبر,463,1,1,3,6,0,0,0,0,0,0,1,0,0,3,142,19,3,1,1,345,24,82,3.4
@@ -294,13 +294,13 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 335,442552,Abdulrahman,Ghareeb,Ghareeb,Abdulrahman Ghareeb,8,6780,Al Nassr,NAS,3,MID,a,,24,0,0,0,1,0,0,0,0,0,0,0,0,0,0,20,2,0,0,0,0,4,54,0.0
 336,442254,Abdullah,Al Hamddan,A. Hamddan,Abdullah Al Hamddan,8,6780,Al Nassr,NAS,4,FWD,a,,608,3,3,2,7,0,0,0,1,0,0,3,1,1,9,138,25,8,4,6,415,50,48,3.7
 337,245402,Abdullah,Al Khaibari,A. Al Khaibari,Abdullah Al Khaibari,8,6780,Al Nassr,NAS,3,MID,a,,799,0,0,4,7,0,0,0,1,0,0,2,0,0,8,408,59,0,0,0,602,38,49,0.2
-338,423618,Abdulelah,Al Amri,A. Al Amri,Abdulelah Al Amri,8,6780,Al Nassr,NAS,2,DEF,d,Doubtful - مشكوك في مشاركته,797,2,0,4,7,0,0,0,2,0,0,9,0,1,12,328,83,2,1,0,636,69,50,15.4
+338,423618,Abdulelah,Al Amri,A. Al Amri,Abdulelah Al Amri,8,6780,Al Nassr,NAS,2,DEF,d,Doubtful - مشكوك في مشاركته,797,2,0,4,7,0,0,0,2,0,0,9,0,1,12,328,83,2,1,0,636,69,50,15.3
 339,486024,Nawaf,Boushal,Boushal,Nawaf Bu Washl,8,6780,Al Nassr,NAS,2,DEF,a,,1432,0,1,6,16,0,0,0,2,0,0,3,0,0,27,535,136,0,3,0,1099,84,50,13.9
 340,493659,Ayman,Yahya,Ayman Yahya,Aiman Yahya,8,6780,Al Nassr,NAS,2,DEF,a,,372,0,1,1,5,0,0,0,0,0,0,0,0,0,10,178,39,1,2,0,266,26,48,0.3
 341,180594,Sultan,Al Ghannam,S. Al Ghannam,Sultan Al Ghannam,8,6780,Al Nassr,NAS,2,DEF,i,Crucial Ligament Injury - Expected Return: Early Jan - إصابة في الرباط الصليبي - العودة المتوقعة : أوائل يناير,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.0
 342,223604,Sami,Al Naji,Al Naji,Sami Al Naji,8,6780,Al Nassr,NAS,3,MID,a,,84,0,1,0,1,0,0,0,1,0,0,0,0,0,1,78,15,0,1,0,0,12,44,0.0
 344,501709,Nawaf,Al Aqidi,N. Al Aqidi,Nawaf Al Aqidi,8,6780,Al Nassr,NAS,1,GK,i,Elbow Injury - Expected Return: Early Jan - إصابة في المرفق - العودة المتوقعة: أوائل يناير,180,0,0,0,3,0,0,0,0,0,2,0,0,0,0,35,22,0,0,0,100,5,44,0.5
-345,501711,Mohammed,Maran,Maran,Mohammed Marran,8,6780,Al Nassr,NAS,4,FWD,i,Muscle Injury - Expected Return: Mid Dec - إصابة عضلية - العودة المتوقعة: منتصف ديسمبر,13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,44,0.0
+345,501711,Mohammed,Maran,Maran,Mohammed Marran,8,6780,Al Nassr,NAS,4,FWD,a,,13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,44,0.0
 347,577438,Wesley,Gassova Ribeiro Teixeira,Wesley,,8,6780,Al Nassr,NAS,3,MID,u,Loan to Cruzeiro - اعارة الى كروزيرو,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.0
 348,615816,Saad Hussain,Haqawi,Haqawi,Saad Haqawi,8,6780,Al Nassr,NAS,4,FWD,a,,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,2,0,0,0,0,2,44,0.0
 349,523953,Saad,Al Nasser,S. Al Nasser,Saad Al Nasser,8,6780,Al Nassr,NAS,2,DEF,a,,204,0,0,0,3,0,0,0,1,0,0,3,0,0,4,102,25,0,0,0,148,13,43,0.1
@@ -314,7 +314,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 358,444313,Nader,Al Sharari,N. Al Sharari,Nader Al Sharari,8,6780,Al Nassr,NAS,2,DEF,a,,51,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,5,0,0,0,0,3,39,0.0
 359,445331,Raghed,Al Najjar,R. Al Najjar,Raghid Najjar,8,6780,Al Nassr,NAS,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.0
 360,564914,Salim,AL Najdi,Al Najdi,Salem Al Najdi,8,6780,Al Nassr,NAS,2,DEF,a,,599,0,1,2,8,0,0,0,1,0,0,0,0,0,6,206,62,0,0,0,331,32,39,6.6
-361,615793,Awad,Aman,Aman,Awad Aman,8,6780,Al Nassr,NAS,2,DEF,d,Doubtful - مشكوك في مشاركته,503,0,0,3,5,0,0,0,3,0,0,0,0,0,7,153,41,0,0,0,406,26,39,0.5
+361,615793,Awad,Aman,Aman,Awad Aman,8,6780,Al Nassr,NAS,2,DEF,a,,503,0,0,3,5,0,0,0,3,0,0,0,0,0,7,153,41,0,0,0,406,26,39,0.5
 362,669149,Mubarak bin Ahmed,Al Buainain,Al Buainain,,8,6780,Al Nassr,NAS,1,GK,u,Unregistered - غير مقيّد,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.0
 604,534462,Aser,Hawsawi,A. Hawsawi,Aser Hawsawi,8,6780,Al Nassr,NAS,2,DEF,u,Unregistered - غير مقيّد,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.0
 648,485385,Samuel,de Almeida Costa,Samu,Samú Costa,8,6780,Al Nassr,NAS,3,MID,a,,1125,6,2,4,14,0,0,0,5,0,0,18,1,2,9,565,120,13,1,5,1032,106,62,4.0
@@ -367,7 +367,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 662,499015,Kader,Keita,Keita,,9,9622,Al Riyadh,RIY,3,MID,a,,1075,1,0,3,26,0,0,0,3,1,0,2,1,1,7,491,92,4,2,0,519,45,50,0.2
 702,564439,Yasser Muhammad,Al Musa,Y. Al Mousa,Yasser Al Musa,9,9622,Al Riyadh,RIY,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.0
 708,761411,Ahmed Rasheed,Al Anazi,A. Al Anazi,,9,9622,Al Riyadh,RIY,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.0
-102,616217,Ricardo Mathias,da Silva,Mathias,Ricardo Mathias,10,6774,Al Shabab,SHB,4,FWD,a,,798,4,3,4,9,0,0,0,1,0,0,6,0,0,3,88,24,10,1,6,578,55,45,6.9
+102,616217,Ricardo Mathias,da Silva,Mathias,Ricardo Mathias,10,6774,Al Shabab,SHB,4,FWD,a,,798,4,3,4,9,0,0,0,1,0,0,6,0,0,3,88,24,10,1,6,578,55,45,6.8
 169,669090,Abdulaziz,Hadhood,A. Hadhood,Abdulaziz Hadhood,10,6774,Al Shabab,SHB,4,FWD,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.0
 175,215658,Ali,Al Bulayhi,Al Bulayhi,Ali Al Bulayhi,10,6774,Al Shabab,SHB,2,DEF,a,,674,2,0,2,11,0,0,0,1,1,0,4,1,1,0,318,59,2,0,1,453,46,46,3.5
 259,248478,Abdulrahman,Al Obud,Al Obud,Abdulrahman Al Obud,10,6774,Al Shabab,SHB,3,MID,d,Doubtful - مشكوك في مشاركته,193,0,0,1,4,0,0,0,0,0,0,0,0,0,3,65,11,2,0,2,37,7,43,0.4
@@ -460,7 +460,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 463,109853,Ahmed,Al Kassar,Al Kassar,Ahmed Al Kassar,12,6775,Al Qadsiah,QAD,1,GK,a,,180,0,0,0,2,0,0,0,0,0,3,0,0,0,0,26,13,0,0,0,119,5,43,0.9
 464,604258,Mohammed Waheeb,Abu Al Shamat,M. Al Shamat,Mohammed Abu Al Shamat,12,6775,Al Qadsiah,QAD,2,DEF,a,,1194,5,4,5,13,0,0,0,4,0,0,11,5,2,28,608,104,7,5,5,1036,130,70,45.8
 465,88477,Nacho,Fernandez,Nacho,Nacho,12,6775,Al Qadsiah,QAD,2,DEF,a,,1058,1,2,4,11,0,0,0,3,0,0,13,0,0,6,657,125,2,2,1,917,86,55,33.1
-466,501039,Gastón,Álvarez,Álvarez,,12,6775,Al Qadsiah,QAD,2,DEF,a,,1440,0,1,6,15,0,0,0,2,0,0,8,0,0,22,803,127,2,1,1,1102,91,53,9.8
+466,501039,Gastón,Álvarez,Álvarez,,12,6775,Al Qadsiah,QAD,2,DEF,a,,1440,0,1,6,15,0,0,0,2,0,0,8,0,0,22,803,127,2,1,1,1102,91,53,9.9
 467,109962,Yasir,Al Shahrani,Y. Al Shahrani,Yasser Al Shahrani,12,6775,Al Qadsiah,QAD,2,DEF,a,,652,0,1,1,9,0,0,0,1,0,0,0,0,0,6,400,76,1,1,0,488,37,44,0.4
 468,532243,Jehad,Thakri,J. Thakri,Jehad Thakri,12,6775,Al Qadsiah,QAD,2,DEF,a,,929,0,0,5,9,0,0,0,1,0,0,1,0,0,13,513,91,0,1,2,819,58,44,2.8
 469,170110,Mohammed,Qassem,M. Qasem,Mohammed Qassim,12,6775,Al Qadsiah,QAD,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.1
@@ -488,7 +488,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 515,566167,Abdulaziz,Al Elewa,Al Elewa,Abdulaziz Al Elewai,12,6775,Al Qadsiah,QAD,3,MID,a,,472,1,0,0,6,0,0,0,0,0,0,0,1,0,2,140,25,2,2,1,230,22,46,1.7
 606,628794,Iker,Almena,I. Almena,,12,6775,Al Qadsiah,QAD,3,MID,u,Loan to Dinamo Zagreb - إعارة الى دينامو زغرب,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,49,0.0
 607,617535,Carlos,Jimenez,Jimenez,,12,6775,Al Qadsiah,QAD,3,MID,u,Loan to Jeddah - إعارة الى جدة,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,0.1
-658,433036,Tijjani,Reijnders,Reijnders,,12,6775,Al Qadsiah,QAD,3,MID,a,,1102,8,3,5,12,0,0,0,0,0,0,12,4,5,9,555,70,23,5,8,942,117,77,32.3
+658,433036,Tijjani,Reijnders,Reijnders,,12,6775,Al Qadsiah,QAD,3,MID,a,,1102,8,3,5,12,0,0,0,0,0,0,12,4,5,9,555,70,23,5,8,942,117,77,32.2
 689,634039,Mahamadou,Sangaré,Sangare,,12,6775,Al Qadsiah,QAD,4,FWD,a,,135,1,0,0,1,0,0,0,0,0,0,0,0,0,1,23,2,2,0,0,24,10,50,0.0
 697,662142,Suleman,Sani,Sani,,12,6775,Al Qadsiah,QAD,3,MID,a,,283,0,0,1,2,0,0,0,0,0,0,0,0,0,6,87,27,1,2,1,245,15,50,0.0
 699,725579,Ali,Diabaté,Diabate,,12,6775,Al Qadsiah,QAD,2,DEF,a,,27,0,0,0,0,0,0,0,0,0,0,0,0,0,0,22,1,0,0,0,0,1,44,0.0
@@ -499,7 +499,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 495,613250,Muhannad,Al Yahya,Al Yahya,Muhannad Al Yahya,13,15213,Al Kholood,KLD,1,GK,a,,90,0,0,0,3,0,0,0,0,0,2,0,0,0,0,17,12,0,0,0,22,2,40,0.2
 496,726676,Mansour,Camara,Camara,,13,15213,Al Kholood,KLD,2,DEF,a,,1350,0,2,0,31,0,0,0,6,0,0,5,0,0,10,538,165,0,2,1,792,54,41,4.0
 497,635636,Rashid Enad,Al Mutairi,R. Al Mutairi,,13,15213,Al Kholood,KLD,2,DEF,u,Unregistered - غير مقيّد,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.1
-498,581054,Hamed,Al Shanqiti,Al Shanqeeti,Hamed Al Shanqiti,13,15213,Al Kholood,KLD,1,GK,a,,1350,0,0,0,29,0,2,0,2,0,40,2,0,0,0,312,121,0,0,0,764,45,40,18.2
+498,581054,Hamed,Al Shanqiti,Al Shanqeeti,Hamed Al Shanqiti,13,15213,Al Kholood,KLD,1,GK,a,,1350,0,0,0,29,0,2,0,2,0,40,2,0,0,0,312,121,0,0,0,764,45,40,18.3
 499,471194,Ramzi,Solan,R. Solan,Ramzi Solan,13,15213,Al Kholood,KLD,2,DEF,a,,1297,0,4,1,24,0,0,0,3,0,0,1,0,0,23,380,112,1,5,0,757,59,45,0.6
 500,223123,Abdulrahman,Al Dawsari,A. Al Dawsari,Abdulrahman Al Dosari,13,15213,Al Kholood,KLD,3,MID,a,,684,1,1,0,16,0,0,0,0,0,0,2,0,1,4,333,43,2,1,1,330,35,43,4.3
 501,635725,Abdulmalek,A. Al Harbi,A. Al Harbi,Abdulmalik Al Harbi,13,15213,Al Kholood,KLD,4,FWD,u,Unregistered - غير مقيّد,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.0
@@ -554,11 +554,11 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 545,635713,Mohammed Walid,Al Dawsari,M.W. Al Dawsari,Mohammed Al Dossary,14,15209,NEOM SC,NEO,2,DEF,a,,165,0,0,1,1,0,0,0,1,0,0,0,0,0,0,35,6,0,0,0,40,7,42,0.5
 547,670448,Anwar,Sharahili,A. Sharahili,,14,15209,NEOM SC,NEO,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.0
 548,220023,Ala,Al Hajji,Al Hajji,Alaa Al Hejji,14,15209,NEOM SC,NEO,3,MID,a,,634,1,0,2,8,0,0,0,2,1,0,1,1,0,11,414,60,2,1,1,442,32,49,0.2
-549,607088,Nathan,Zeze,Zeze,,14,15209,NEOM SC,NEO,2,DEF,a,,1440,0,0,5,18,0,0,0,1,0,0,7,0,0,11,987,155,1,0,1,928,90,51,10.2
+549,607088,Nathan,Zeze,Zeze,,14,15209,NEOM SC,NEO,2,DEF,a,,1440,0,0,5,18,0,0,0,1,0,0,7,0,0,11,987,155,1,0,1,928,90,51,10.1
 550,204727,Malang,Sarr,Sarr,,14,15209,NEOM SC,NEO,2,DEF,a,,1440,0,0,5,18,0,0,0,0,0,0,8,0,0,13,959,196,1,0,0,952,97,54,17.1
 551,638595,Amadou,Kone,A. Kone,,14,15209,NEOM SC,NEO,3,MID,d,Doubtful - مشكوك في مشاركته,667,3,2,3,7,0,0,0,2,0,0,7,0,0,7,373,55,5,4,1,497,56,53,7.6
 552,543324,Luciano,Rodríguez,Luciano,,14,15209,NEOM SC,NEO,4,FWD,u,Loan to Cruzeiro - اعارة الى كروزيرو,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,55,0.0
-553,59966,Alexandre,Lacazette,Lacazette,,14,15209,NEOM SC,NEO,4,FWD,a,,1174,7,2,5,13,0,0,0,1,0,0,6,4,4,10,266,50,12,4,5,754,85,70,21.7
+553,59966,Alexandre,Lacazette,Lacazette,,14,15209,NEOM SC,NEO,4,FWD,a,,1174,7,2,5,13,0,0,0,1,0,0,6,4,4,10,266,50,12,4,5,754,85,70,21.6
 554,172841,Said,Benrahma,Benrahma,,14,15209,NEOM SC,NEO,3,MID,a,,627,5,3,2,7,0,0,0,0,0,0,10,3,2,5,232,33,10,5,2,490,70,73,10.0
 620,197141,Abdulrahman,Dagriri,Dagriri,Abdulrahman Dagriri,14,15209,NEOM SC,NEO,1,GK,a,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,-1,40,0.2
 622,536219,Muhannad,Abu Taha,Abu Taha,Mohannad Abu Taha,14,15209,NEOM SC,NEO,2,DEF,a,,871,1,2,3,12,0,0,0,1,0,0,1,0,0,18,354,91,1,3,1,416,62,49,0.7
@@ -641,7 +641,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 21,110072,Mohammed,Jahfali,M. Jahfali,Mohammed Jahfali,17,6777,Al Faisaly,FSL,2,DEF,a,,252,0,0,0,5,0,0,0,2,0,0,0,0,0,3,120,33,0,0,0,113,7,37,0.6
 22,170409,Andrei,Girotto,Girotto,Andrei Girotto,17,6777,Al Faisaly,FSL,2,DEF,d,Doubtful - مشكوك في مشاركته,1375,2,1,3,29,0,0,0,2,0,0,2,2,0,24,722,208,3,2,2,847,93,48,11.9
 23,178284,Yassin,Barnawi,Barnawi,Yaseen Barnawi,17,6777,Al Faisaly,FSL,2,DEF,a,,1104,0,1,3,21,0,0,0,0,0,0,2,0,0,12,277,96,0,5,0,503,47,39,1.7
-24,189542,Alexandre,Mendy,A. Mendy,Alexandre Mendy,17,6777,Al Faisaly,FSL,4,FWD,a,,1440,9,2,3,31,0,0,0,2,0,0,9,2,2,6,187,28,19,0,14,962,92,56,9.3
+24,189542,Alexandre,Mendy,A. Mendy,Alexandre Mendy,17,6777,Al Faisaly,FSL,4,FWD,a,,1440,9,2,3,31,0,0,0,2,0,0,9,2,2,6,187,28,19,0,14,962,92,56,9.4
 25,216165,Christian,Bassogog,Bassogog,,17,6777,Al Faisaly,FSL,3,MID,d,Doubtful - مشكوك في مشاركته,848,1,1,2,15,0,0,0,1,0,0,0,1,0,4,237,59,2,4,1,385,38,54,0.7
 26,223762,Jaime,Seoane,Seoane,,17,6777,Al Faisaly,FSL,3,MID,a,,1013,0,3,2,23,0,0,0,2,0,0,0,0,0,4,378,73,4,7,0,510,46,49,0.2
 27,242656,Hassan,Al Harbi,H. Al Harbi,,17,6777,Al Faisaly,FSL,2,DEF,u,Move to Al Okhdood - انتقال الى الاخدود,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.0
@@ -708,10 +708,10 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 72,613253,Khalid,Asiri,K. Asiri,Khalid Al Asiri,18,9621,Diriyah Club,DIR,2,DEF,a,,361,0,0,0,6,0,0,0,1,0,0,0,0,0,5,166,30,0,0,0,196,13,38,0.2
 79,465526,Enzo,Millot,E. Millot,,18,9621,Diriyah Club,DIR,3,MID,s,Suspended for Round 17 - موقوف عن الجولة الـ17,1233,1,0,3,19,0,0,0,4,0,0,1,0,0,12,589,118,5,5,4,766,56,58,0.7
 172,576944,Abdullah,Al Zaid,A. Al Zaid,Abdullah Al Zaid,18,9621,Diriyah Club,DIR,3,MID,a,,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11,1,0,0,0,0,2,45,0.1
-177,447203,Darwin Nunez,Nunez,Darwin Nunez,,18,9621,Diriyah Club,DIR,4,FWD,a,,1163,7,3,3,18,0,0,1,0,0,0,8,4,2,3,171,51,15,1,8,648,88,73,6.2
+177,447203,Darwin Nunez,Nunez,Darwin Nunez,,18,9621,Diriyah Club,DIR,4,FWD,a,,1163,7,3,3,18,0,0,1,0,0,0,8,4,2,3,171,51,15,1,8,648,88,73,6.3
 398,555887,Hussain,Al Sibyani,H. Al Sibyani,Hussain Al Sibyani,18,9621,Diriyah Club,DIR,2,DEF,a,,759,0,1,2,13,0,0,0,1,0,0,1,0,0,21,172,63,0,1,0,517,37,39,2.3
 614,540791,Fahad,Al Obaid,Al Obaid,Fahad Al Obaid,18,9621,Diriyah Club,DIR,2,DEF,u,Unregistered - غير مقيّد,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.5
-615,149736,Chancel,Mbemba,Mbemba,,18,9621,Diriyah Club,DIR,2,DEF,a,,1426,0,0,4,20,0,0,0,1,0,0,6,0,0,8,620,163,2,0,2,926,72,48,3.4
+615,149736,Chancel,Mbemba,Mbemba,,18,9621,Diriyah Club,DIR,2,DEF,a,,1426,0,0,4,20,0,0,0,1,0,0,6,0,0,8,620,163,2,0,2,926,72,48,3.5
 628,80801,Idrissa,Gueye,Gana,,18,9621,Diriyah Club,DIR,3,MID,a,,1196,2,1,3,18,0,0,0,3,0,0,5,0,0,32,584,107,3,2,1,893,73,55,0.4
 629,96645,Berat,Djimsiti,Djimsiti,,18,9621,Diriyah Club,DIR,2,DEF,a,,1053,0,0,3,16,0,0,0,0,0,0,5,0,0,6,484,111,0,0,1,665,53,50,0.2
 668,581134,Adil,Boulbina,Boulbina,,18,9621,Diriyah Club,DIR,3,MID,a,,829,2,3,1,12,0,0,0,0,0,0,3,0,1,4,240,38,6,5,3,520,48,65,1.0

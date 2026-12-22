@@ -164,14 +164,25 @@ gw,15,8,679,625949,Abdoulaye Kanté,MID,10,False
 gw,15,9,24,189542,Alexandre Mendy,FWD,15,False
 gw,15,10,677,178301,Ollie Watkins,FWD,14,False
 gw,15,11,327,14937,Cristiano Ronaldo,FWD,12,False
-season,,1,438,425632,Mailson,GK,87,False
-season,,2,464,604258,Mohammed Abu Al Shamat,DEF,127,False
-season,,3,191,517563,Mohammed Mahzari,DEF,115,False
-season,,4,550,204727,Malang Sarr,DEF,96,False
-season,,5,658,433036,Tijjani Reijnders,MID,117,False
-season,,6,200,171317,Rúben Neves,MID,111,False
-season,,7,207,180793,Sergej Savić,MID,108,False
-season,,8,427,172782,Josh Brownhill,MID,97,False
-season,,9,74,144485,Ivan Toney,FWD,167,True
-season,,10,327,14937,Cristiano Ronaldo,FWD,109,False
-season,,11,677,178301,Ollie Watkins,FWD,105,False
+gw,16,1,212,120026,Yassine Bono,GK,14,False
+gw,16,2,210,222784,Théo Hernández,DEF,26,False
+gw,16,3,191,517563,Mohammed Mahzari,DEF,23,False
+gw,16,4,181,86129,Kalidou Koulibaly,DEF,17,False
+gw,16,5,431,119718,Yannick Carrasco,MID,29,False
+gw,16,6,470,221766,Julian Quinones,MID,22,False
+gw,16,7,291,194252,Steven Bergwijn,MID,20,False
+gw,16,8,429,437504,Yacine Adli,MID,19,False
+gw,16,9,177,447203,Darwin Nunez Nunez,FWD,29,True
+gw,16,10,293,234991,Youssef En-Nesyri,FWD,27,False
+gw,16,11,435,168506,Roger Martínez,FWD,22,False
+season,,1,438,425632,Mailson,GK,97,False
+season,,2,191,517563,Mohammed Mahzari,DEF,138,False
+season,,3,464,604258,Mohammed Abu Al Shamat,DEF,130,False
+season,,4,550,204727,Malang Sarr,DEF,97,False
+season,,5,200,171317,Rúben Neves,MID,128,False
+season,,6,207,180793,Sergej Savić,MID,126,False
+season,,7,431,119718,Yannick Carrasco,MID,124,False
+season,,8,658,433036,Tijjani Reijnders,MID,117,False
+season,,9,74,144485,Ivan Toney,FWD,173,True
+season,,10,327,14937,Cristiano Ronaldo,FWD,127,False
+season,,11,293,234991,Youssef En-Nesyri,FWD,112,False
